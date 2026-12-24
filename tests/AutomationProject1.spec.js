@@ -1,0 +1,1 @@
+console.log('Running AutomationProject1.spec.js tests...');
